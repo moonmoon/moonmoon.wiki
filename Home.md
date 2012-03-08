@@ -2,3 +2,4 @@ Moonmoon is a web based aggregator similar to planetplanet. It can be used to bl
 
 * [[How to install]]
 * [[FAQ]]
+* [[Contributing]]
