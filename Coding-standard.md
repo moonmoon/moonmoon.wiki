@@ -19,6 +19,7 @@ In particular:
 ## Naming
 
 * Variables and function/method names should use lowerCamelCase, ex: getThingsDone(), $myNiceVariable
+* Unit tests are not concerned by this rule, the name of the methods being very verbose
 * Classes names start with a capital Letter
 * Use significant names if possible
 
